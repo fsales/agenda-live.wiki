@@ -2,7 +2,13 @@
 
 ### Iniciando projeto
 
-Criando o projeto angular 9.
+1. instalar angular
+
+```markdown
+$ npm install -g @angular/cli
+```
+
+2. Criando o projeto angular 9.
 
 ```markdown
 
