@@ -22,3 +22,10 @@ $ ng new {nome_projeto}
 $ ng add @angular/material
 ```
 
+4. Executar aplicação
+
+```markdown
+
+$ ng serve --port 3336 -o
+```
+
