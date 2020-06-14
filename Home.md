@@ -29,3 +29,7 @@ $ ng add @angular/material
 $ ng serve --port 3336 -o
 ```
 
+5. Criar componente
+````
+$ ng c ${caminho_componente}
+````
