@@ -33,3 +33,6 @@ $ ng serve --port 3336 -o
 ````
 $ ng c ${caminho_componente}
 ````
+
+6. Grid demo
+https://tburleson-layouts-demos.firebaseapp.com/#/docs
