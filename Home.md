@@ -36,3 +36,11 @@ $ ng c ${caminho_componente}
 
 6. Grid demo
 https://tburleson-layouts-demos.firebaseapp.com/#/docs
+
+7. Instalar angular flex-layout
+
+8. Criando service
+
+````
+$ ng s ${caminho_componente}
+````
